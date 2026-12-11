@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Alli Maki: artesanías hechas con amor. Manillas, bolsos, accesorios y decoración artesanal en Colombia.">
+  <meta name="theme-color" content="#f8f1e5">
+  <title>Alli Maki | Artesanías hechas con amor</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--cream:#fbf6ec;--paper:#fffdf8;--brown:#542b16;--brown2:#744321;--orange:#df762c;--yellow:#f3bd35;--green:#647b4b;--ink:#30251d;--muted:#76695e;--line:#eadfce;--shadow:0 18px 50px rgba(73,43,20,.10)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:"DM Sans",sans-serif}a{color:inherit;text-decoration:none}button,input{font:inherit}.wrap{width:min(1160px,calc(100% - 40px));margin:auto}
+    .topbar{background:var(--brown);color:#fff4df;text-align:center;padding:9px 15px;font-size:.78rem;letter-spacing:.08em}
+    header{position:sticky;top:0;z-index:20;background:rgba(251,246,236,.94);backdrop-filter:blur(12px);border-bottom:1px solid rgba(84,43,22,.10)}
+    .nav{height:82px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:10px;font-family:"Playfair Display",serif;font-size:1.35rem;font-weight:800;color:var(--brown)}.brand img{width:61px;height:61px;object-fit:contain;border-radius:50%}.navlinks{display:flex;align-items:center;gap:27px;color:#5f4b3b;font-size:.91rem}.navlinks a:hover{color:var(--orange)}.nav-actions{display:flex;align-items:center;gap:10px}.cart-btn,.menu-btn{border:1px solid var(--line);background:var(--paper);color:var(--brown);border-radius:999px;padding:11px 16px;cursor:pointer;font-weight:700}.cart-count{display:inline-grid;place-items:center;background:var(--orange);color:white;border-radius:50%;width:21px;height:21px;font-size:.72rem;margin-left:5px}.menu-btn{display:none}
+    .hero{padding:62px 0 74px;overflow:hidden}.hero-grid{display:grid;grid-template-columns:1.02fr .98fr;align-items:center;gap:55px}.eyebrow{color:var(--green);font-weight:700;text-transform:uppercase;letter-spacing:.16em;font-size:.75rem}.hero h1{font-family:"Playfair Display",serif;color:var(--brown);font-size:clamp(3rem,6vw,5.4rem);line-height:1.02;margin:17px 0 20px;letter-spacing:-.04em}.hero h1 em{color:var(--orange);font-style:normal}.hero p{color:var(--muted);line-height:1.8;max-width:520px;font-size:1.04rem}.hero-buttons{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:14px 22px;border-radius:999px;font-weight:700;border:0;cursor:pointer;transition:.2s}.btn-primary{background:var(--brown);color:#fff}.btn-primary:hover{background:var(--orange);transform:translateY(-2px)}.btn-outline{border:1px solid #cdbba5;color:var(--brown);background:transparent}.btn-outline:hover{background:#f1e6d6}.hero-art{position:relative;min-height:470px;display:grid;place-items:center}.hero-photo{width:min(100%,480px);height:455px;object-fit:cover;border-radius:48% 48% 24px 24px;box-shadow:var(--shadow);border:9px solid var(--paper)}.hero-sticker{position:absolute;bottom:25px;left:-12px;background:var(--yellow);color:var(--brown);width:116px;height:116px;border-radius:50%;display:grid;place-items:center;text-align:center;font-family:"Playfair Display",serif;font-weight:700;transform:rotate(-12deg);box-shadow:var(--shadow);padding:15px}.floating-note{position:absolute;right:-5px;top:45px;background:var(--paper);padding:14px 18px;border-radius:16px;box-shadow:var(--shadow);color:var(--brown);font-size:.85rem;font-weight:700}
+    .strip{background:#efe3d1;padding:23px 0}.strip-inner{display:flex;justify-content:space-around;gap:20px;flex-wrap:wrap;color:var(--brown);font-weight:700;font-size:.9rem}.strip span{display:flex;align-items:center;gap:9px}
+    section{padding:78px 0}.section-head{text-align:center;max-width:650px;margin:0 auto 38px}.section-head .eyebrow{margin-bottom:12px}.section-head h2{font:700 clamp(2.1rem,4vw,3.25rem)/1.12 "Playfair Display",serif;color:var(--brown);margin:0 0 13px}.section-head p{color:var(--muted);line-height:1.7;margin:0}.filters{display:flex;justify-content:center;gap:9px;flex-wrap:wrap;margin-bottom:27px}.filter{border:1px solid var(--line);background:var(--paper);color:var(--brown);border-radius:99px;padding:9px 17px;cursor:pointer}.filter.active,.filter:hover{background:var(--brown);color:white;border-color:var(--brown)}.catalog-tools{display:flex;justify-content:center;margin:0 auto 25px}.search{width:min(420px,100%);border:1px solid var(--line);background:var(--paper);border-radius:99px;padding:13px 18px;outline:none}.search:focus{border-color:var(--orange)}
+    .products{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}.product{background:var(--paper);border:1px solid #efe5d7;border-radius:19px;overflow:hidden;transition:.25s;box-shadow:0 5px 20px rgba(73,43,20,.035)}.product:hover{transform:translateY(-6px);box-shadow:var(--shadow)}.product-img{height:220px;width:100%;object-fit:cover;background:#eadbc8;display:block}.product-body{padding:17px}.tag{display:inline-block;color:var(--green);font-size:.7rem;text-transform:uppercase;letter-spacing:.1em;font-weight:700}.product h3{font:700 1.2rem "Playfair Display",serif;color:var(--brown);margin:8px 0}.product p{font-size:.85rem;color:var(--muted);line-height:1.55;min-height:40px;margin:0 0 14px}.product-bottom{display:flex;align-items:center;justify-content:space-between;gap:10px}.price{font-weight:800;color:var(--brown)}.add{background:#f3e8d8;color:var(--brown);border:0;border-radius:50%;width:39px;height:39px;font-size:1.35rem;cursor:pointer}.add:hover{background:var(--orange);color:white}.empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:30px}
+    .story{background:#efe5d6}.story-grid{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:55px}.story-img{width:100%;height:430px;object-fit:cover;border-radius:22px;box-shadow:var(--shadow)}.story-copy h2{font:700 clamp(2.2rem,4vw,3.2rem)/1.12 "Playfair Display",serif;color:var(--brown);margin:13px 0 18px}.story-copy p{color:var(--muted);line-height:1.85}.values{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:25px}.value{background:rgba(255,253,248,.75);border-radius:14px;padding:16px}.value b{display:block;color:var(--brown);margin-bottom:5px}.value small{color:var(--muted);line-height:1.5}
+    .gallery{display:grid;grid-template-columns:1.2fr .8fr .8fr;grid-template-rows:190px 190px;gap:14px}.gallery img{width:100%;height:100%;object-fit:cover;border-radius:17px}.gallery img:first-child{grid-row:span 2}
+    .cta{background:var(--brown);color:#fff4df;text-align:center;padding:66px 20px;border-radius:28px}.cta h2{font:700 clamp(2rem,4vw,3.1rem) "Playfair Display",serif;margin:0 0 12px}.cta p{color:#e8d7c2;max-width:600px;margin:0 auto 25px;line-height:1.7}.cta .btn{background:var(--yellow);color:var(--brown)}
+    footer{margin-top:78px;background:#342116;color:#f8ead7;padding:48px 0 22px}.footer-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:40px}.footer-brand{font:700 1.8rem "Playfair Display",serif}.footer-grid p,.footer-grid a{color:#d8c4ad;line-height:1.8;font-size:.9rem}.footer-grid h4{margin:0 0 12px;color:#fff}.footer-bottom{border-top:1px solid #604832;margin-top:32px;padding-top:18px;color:#bda68d;font-size:.8rem;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    .overlay{position:fixed;inset:0;background:rgba(25,15,9,.45);z-index:40;opacity:0;pointer-events:none;transition:.25s}.overlay.show{opacity:1;pointer-events:auto}.cart-panel{position:fixed;z-index:50;right:0;top:0;height:100%;width:min(430px,100%);background:var(--paper);padding:25px;transform:translateX(105%);transition:.3s;display:flex;flex-direction:column;box-shadow:-15px 0 50px rgba(0,0,0,.15)}.cart-panel.show{transform:translateX(0)}.cart-head{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);padding-bottom:16px}.cart-head h3{font:700 1.7rem "Playfair Display",serif;color:var(--brown);margin:0}.close{border:0;background:#f0e5d7;border-radius:50%;width:37px;height:37px;cursor:pointer;font-size:1.2rem}.cart-items{overflow:auto;flex:1;padding:15px 0}.cart-item{display:grid;grid-template-columns:1fr auto;gap:10px;padding:13px 0;border-bottom:1px solid var(--line)}.cart-item b{color:var(--brown)}.cart-item small{display:block;color:var(--muted);margin-top:5px}.qty{display:flex;align-items:center;gap:8px}.qty button{border:1px solid var(--line);background:white;border-radius:50%;width:27px;height:27px;cursor:pointer}.cart-total{border-top:1px solid var(--line);padding-top:17px}.total-line{display:flex;justify-content:space-between;font-weight:800;color:var(--brown);font-size:1.1rem;margin-bottom:15px}.checkout{width:100%;background:#27864d;color:white}.cart-empty{text-align:center;color:var(--muted);padding:40px 10px}.notice{position:fixed;bottom:22px;left:50%;transform:translate(-50%,20px);opacity:0;background:var(--brown);color:white;padding:12px 18px;border-radius:99px;z-index:70;transition:.25s;pointer-events:none;font-size:.9rem}.notice.show{opacity:1;transform:translate(-50%,0)}
+    @media(max-width:900px){.hero-grid,.story-grid{grid-template-columns:1fr;gap:30px}.hero-copy{text-align:center}.hero-copy p{margin-inline:auto}.hero-buttons{justify-content:center}.hero-art{min-height:390px}.hero-photo{height:390px}.products{grid-template-columns:repeat(2,1fr)}.footer-grid{grid-template-columns:1fr 1fr}.footer-grid>div:first-child{grid-column:1/-1}}
+    @media(max-width:650px){.wrap{width:min(100% - 28px,1160px)}.nav{height:70px}.brand{font-size:1.1rem}.brand img{width:48px;height:48px}.menu-btn{display:block}.navlinks{display:none;position:absolute;top:70px;left:0;right:0;background:var(--cream);padding:18px 24px 23px;flex-direction:column;align-items:flex-start;border-bottom:1px solid var(--line)}.navlinks.open{display:flex}.cart-btn{padding:10px 12px}.hero{padding:42px 0 50px}.hero h1{font-size:3.1rem}.hero-art{min-height:330px}.hero-photo{height:330px;width:90%}.hero-sticker{width:90px;height:90px;font-size:.85rem;left:0}.floating-note{right:0;top:22px;font-size:.75rem}.strip-inner{justify-content:center;font-size:.8rem}section{padding:58px 0}.products{gap:12px}.product-img{height:155px}.product-body{padding:12px}.product h3{font-size:1.05rem}.product p{font-size:.78rem;min-height:50px}.price{font-size:.9rem}.gallery{grid-template-columns:1fr 1fr;grid-template-rows:150px 150px}.gallery img:first-child{grid-row:auto;grid-column:span 2}.story-img{height:300px}.values{grid-template-columns:1fr}.footer-grid{grid-template-columns:1fr;gap:20px}.footer-grid>div:first-child{grid-column:auto}.footer-bottom{display:block}.footer-bottom span{display:block;margin-top:7px}}
+  </style>
+</head>
+<body>
+  <div class="topbar">✦ HECHO A MANO, CON HISTORIA Y MUCHO AMOR ✦ ENVÍOS EN COLOMBIA</div>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#inicio"><img src="logo-allimaki.webp" alt="Logotipo Alli Maki"> <span>Alli Maki</span></a>
+      <nav class="navlinks" id="navlinks">
+        <a href="#inicio">Inicio</a><a href="#catalogo">Productos</a><a href="#nosotros">Nuestra historia</a><a href="#galeria">Galería</a><a href="#contacto">Contacto</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="cart-btn" onclick="openCart()" aria-label="Abrir carrito">🛍️ <span class="cart-count" id="cartCount">0</span></button>
+        <button class="menu-btn" onclick="toggleMenu()" aria-label="Abrir menú">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow">Creaciones con identidad</div>
+          <h1>El arte de crear <em>con las manos.</em></h1>
+          <p>En Alli Maki creemos que los pequeños detalles cuentan grandes historias. Descubre accesorios y piezas artesanales llenas de color, dedicación y personalidad.</p>
+          <div class="hero-buttons"><a class="btn btn-primary" href="#catalogo">Explorar catálogo <span>→</span></a><a class="btn btn-outline" href="#nosotros">Conoce nuestra historia</a></div>
+        </div>
+        <div class="hero-art">
+          <img class="hero-photo" src="https://images.unsplash.com/photo-1611652022419-a9419f74343d?auto=format&fit=crop&w=1000&q=85" alt="Accesorios artesanales hechos a mano">
+          <div class="hero-sticker">Único<br>como tú ✦</div><div class="floating-note">♡ Artesanía con propósito</div>
+        </div>
+      </div>
+    </section>
+
+    <div class="strip"><div class="wrap strip-inner"><span>✿ Diseños originales</span><span>♡ Hecho con dedicación</span><span>✦ Detalles personalizados</span><span>⌂ Desde Colombia</span></div></div>
+
+    <section id="catalogo">
+      <div class="wrap">
+        <div class="section-head"><div class="eyebrow">Encuentra tu favorito</div><h2>Pequeñas piezas, grandes historias</h2><p>Explora nuestra colección artesanal. Cada creación tiene su propio encanto y está pensada para acompañarte o convertirse en un regalo especial.</p></div>
+        <div class="filters">
+          <button class="filter active" data-filter="Todos">Todos</button><button class="filter" data-filter="Manillas">Manillas</button><button class="filter" data-filter="Bolsos">Bolsos</button><button class="filter" data-filter="Accesorios">Accesorios</button><button class="filter" data-filter="Decoración">Decoración</button>
+        </div>
+        <div class="catalog-tools"><input class="search" id="search" type="search" placeholder="Buscar una creación..." aria-label="Buscar productos"></div>
+        <div class="products" id="products"></div>
+      </div>
+    </section>
+
+    <section class="story" id="nosotros">
+      <div class="wrap story-grid">
+        <img class="story-img" src="https://images.unsplash.com/photo-1493106641515-6b5631de4bb9?auto=format&fit=crop&w=1000&q=85" alt="Materiales y trabajo artesanal">
+        <div class="story-copy"><div class="eyebrow">Lo que nos inspira</div><h2>Una historia tejida con creatividad y amor.</h2><p>Alli Maki nace de la pasión por crear con las manos y transformar materiales, colores e ideas en piezas especiales. Queremos que cada producto transmita cercanía, autenticidad y el valor de lo hecho artesanalmente.</p><p>Nuestro propósito es conectar con personas que aprecian los detalles, apoyar el trabajo creativo y mantener viva la belleza de los oficios manuales.</p>
+          <div class="values"><div class="value"><b>Creatividad</b><small>Ideas que se convierten en piezas únicas.</small></div><div class="value"><b> dedicación</b><small>Cuidado en cada detalle de elaboración.</small></div><div class="value"><b>Identidad</b><small>Colores y diseños con personalidad.</small></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="galeria">
+      <div class="wrap"><div class="section-head"><div class="eyebrow">Inspiración artesanal</div><h2>El encanto está en los detalles</h2><p>Un vistazo al universo de colores, texturas y creatividad que inspira a Alli Maki.</p></div>
+        <div class="gallery">
+          <img src="https://images.unsplash.com/photo-1617038220319-276d3cfab638?auto=format&fit=crop&w=1000&q=85" alt="Joyería artesanal"><img src="https://images.unsplash.com/photo-1590736969955-71cc94901144?auto=format&fit=crop&w=800&q=85" alt="Accesorios hechos a mano"><img src="https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?auto=format&fit=crop&w=800&q=85" alt="Collares y accesorios"><img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=800&q=85" alt="Estilo artesanal"><img src="https://images.unsplash.com/photo-1602173574767-37ac01994b2a?auto=format&fit=crop&w=800&q=85" alt="Detalles de joyería">
+        </div>
+      </div>
+    </section>
+
+    <section id="contacto" style="padding-top:10px">
+      <div class="wrap"><div class="cta"><div class="eyebrow" style="color:#f3bd35">Hagamos algo especial</div><h2>¿Tienes una idea en mente?</h2><p>Cuéntanos qué estás buscando. Podemos conversar sobre diseños, detalles y pedidos personalizados. ¡Nos encantará crear contigo!</p><a class="btn" id="contactWhatsApp" href="#" target="_blank" rel="noopener">Escríbenos por WhatsApp ↗</a></div></div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div class="footer-grid">
+        <div><div class="footer-brand">Alli Maki ✦</div><p>Artesanías hechas con amor. Creamos detalles que cuentan historias y celebran el valor de lo hecho a mano.</p></div>
+        <div><h4>Explora</h4><a href="#catalogo">Catálogo de productos</a><br><a href="#nosotros">Nuestra historia</a><br><a href="#galeria">Galería</a></div>
+        <div><h4>Hablemos</h4><p>Colombia<br>Pedidos y consultas por WhatsApp<br><a id="footerWhatsApp" href="#" target="_blank" rel="noopener">Contactar tienda ↗</a></p></div>
+      </div>
+      <div class="footer-bottom"><span>© <span id="year"></span> Alli Maki. Todos los derechos reservados.</span><span>Hecho con cariño en Colombia ♡</span></div>
+    </div>
+  </footer>
+
+  <div class="overlay" id="overlay" onclick="closeCart()"></div>
+  <aside class="cart-panel" id="cartPanel" aria-label="Carrito de compras">
+    <div class="cart-head"><h3>Tu carrito 🛍️</h3><button class="close" onclick="closeCart()" aria-label="Cerrar carrito">×</button></div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-total"><div class="total-line"><span>Total</span><span id="cartTotal">$0</span></div><button class="btn checkout" onclick="checkout()">Realizar pedido por WhatsApp ↗</button></div>
+  </aside>
+  <div class="notice" id="notice">Producto agregado al carrito</div>
+
+  <script>
+    // PERSONALIZA ESTE NÚMERO: indicativo de Colombia + número, sin +, espacios ni guiones.
+    const WHATSAPP_NUMBER = "573000000000";
+
+    // Precios de ejemplo en pesos colombianos. Cámbialos por los precios reales de tu negocio.
+    const products = [
+      {id:1,name:"Manilla colores de vida",category:"Manillas",price:18000,desc:"Tejida a mano con una combinación alegre de colores.",img:"https://images.unsplash.com/photo-1611652022419-a9419f74343d?auto=format&fit=crop&w=700&q=80"},
+      {id:2,name:"Manilla esencia natural",category:"Manillas",price:22000,desc:"Un detalle sencillo, artesanal y lleno de personalidad.",img:"https://images.unsplash.com/photo-1573408301185-9146fe634ad0?auto=format&fit=crop&w=700&q=80"},
+      {id:3,name:"Bolso tejido bohemio",category:"Bolsos",price:85000,desc:"Un complemento artesanal para acompañar tus días.",img:"https://images.unsplash.com/photo-1590874103328-eac38a683ce7?auto=format&fit=crop&w=700&q=80"},
+      {id:4,name:"Bolso artesanal natural",category:"Bolsos",price:92000,desc:"Texturas cálidas y estilo para diferentes ocasiones.",img:"https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=700&q=80"},
+      {id:5,name:"Collar alma creativa",category:"Accesorios",price:35000,desc:"Un accesorio especial para darle vida a tu estilo.",img:"https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=700&q=80"},
+      {id:6,name:"Aretes encanto",category:"Accesorios",price:28000,desc:"Diseño artesanal para destacar los pequeños detalles.",img:"https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?auto=format&fit=crop&w=700&q=80"},
+      {id:7,name:"Decoración tejida",category:"Decoración",price:48000,desc:"Un toque hecho a mano para darle calidez a tus espacios.",img:"https://images.unsplash.com/photo-1493106641515-6b5631de4bb9?auto=format&fit=crop&w=700&q=80"},
+      {id:8,name:"Detalle artesanal especial",category:"Decoración",price:42000,desc:"Una pieza decorativa ideal para regalar o coleccionar.",img:"https://images.unsplash.com/photo-1603006905003-be475563bc59?auto=format&fit=crop&w=700&q=80"}
+    ];
+    let cart = [];
+    let activeFilter = "Todos";
+    const money = n => new Intl.NumberFormat("es-CO",{style:"currency",currency:"COP",maximumFractionDigits:0}).format(n);
+    const waLink = message => `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
+
+    function renderProducts(){
+      const term = document.getElementById("search").value.toLowerCase().trim();
+      const filtered = products.filter(p => (activeFilter==="Todos" || p.category===activeFilter) && (p.name.toLowerCase().includes(term) || p.desc.toLowerCase().includes(term)));
+      document.getElementById("products").innerHTML = filtered.length ? filtered.map(p=>`
+        <article class="product">
+          <img class="product-img" src="${p.img}" alt="${p.name}" loading="lazy">
+          <div class="product-body"><span class="tag">${p.category}</span><h3>${p.name}</h3><p>${p.desc}</p>
+            <div class="product-bottom"><span class="price">${money(p.price)}</span><button class="add" onclick="addToCart(${p.id})" aria-label="Agregar ${p.name}">+</button></div>
+          </div>
+        </article>`).join("") : `<div class="empty">No encontramos productos con esa búsqueda. Intenta con otra palabra. ♡</div>`;
+    }
+    document.querySelectorAll(".filter").forEach(btn=>btn.addEventListener("click",()=>{
+      document.querySelectorAll(".filter").forEach(b=>b.classList.remove("active"));
+      btn.classList.add("active");activeFilter=btn.dataset.filter;renderProducts();
+    }));
+    document.getElementById("search").addEventListener("input",renderProducts);
+
+    function addToCart(id){
+      const item=cart.find(p=>p.id===id);
+      if(item)item.qty++;else cart.push({...products.find(p=>p.id===id),qty:1});
+      renderCart();showNotice("¡Producto agregado al carrito!");
+    }
+    function changeQty(id,delta){
+      const item=cart.find(p=>p.id===id);if(!item)return;
+      item.qty+=delta;if(item.qty<=0)cart=cart.filter(p=>p.id!==id);
+      renderCart();
+    }
+    function renderCart(){
+      const count=cart.reduce((s,p)=>s+p.qty,0),total=cart.reduce((s,p)=>s+p.price*p.qty,0);
+      document.getElementById("cartCount").textContent=count;
+      document.getElementById("cartTotal").textContent=money(total);
+      document.getElementById("cartItems").innerHTML=cart.length?cart.map(p=>`
+        <div class="cart-item"><div><b>${p.name}</b><small>${money(p.price)} c/u</small></div>
+          <div class="qty"><button onclick="changeQty(${p.id},-1)">−</button><span>${p.qty}</span><button onclick="changeQty(${p.id},1)">+</button></div>
+        </div>`).join(""):`<div class="cart-empty">Tu carrito está esperando una creación especial. ♡</div>`;
+    }
+    function openCart(){document.getElementById("cartPanel").classList.add("show");document.getElementById("overlay").classList.add("show")}
+    function closeCart(){document.getElementById("cartPanel").classList.remove("show");document.getElementById("overlay").classList.remove("show")}
+    function checkout(){
+      if(!cart.length){showNotice("Agrega al menos un producto.");return}
+      const lines=cart.map(p=>`• ${p.name} x${p.qty}: ${money(p.price*p.qty)}`).join("\n");
+      const total=cart.reduce((s,p)=>s+p.price*p.qty,0);
+      const message=`¡Hola, Alli Maki! Quiero realizar este pedido:\n\n${lines}\n\nTotal: ${money(total)}\n\nMi nombre es:`;
+      window.open(waLink(message),"_blank");
+    }
+    function showNotice(text){const el=document.getElementById("notice");el.textContent=text;el.classList.add("show");setTimeout(()=>el.classList.remove("show"),2200)}
+    function toggleMenu(){document.getElementById("navlinks").classList.toggle("open")}
+    document.querySelectorAll("#navlinks a").forEach(a=>a.addEventListener("click",()=>document.getElementById("navlinks").classList.remove("open")));
+    document.getElementById("contactWhatsApp").href=waLink("¡Hola, Alli Maki! Quisiera conocer más sobre sus artesanías.");
+    document.getElementById("footerWhatsApp").href=waLink("¡Hola, Alli Maki! Quisiera información sobre sus productos.");
+    document.getElementById("year").textContent=new Date().getFullYear();
+    renderProducts();renderCart();
+  </script>
+</body>
+</html>
